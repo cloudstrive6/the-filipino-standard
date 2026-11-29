@@ -7049,3 +7049,14 @@ Per the hard rule (max one retry, then stop), publishing nothing this run rather
 - https://powerphilippines.com/erc-orders-php-1-99-billion-meralco-refund-after-asset-review/
 - https://mb.com.ph/2026/11/27/meralco-ordered-to-refund-2-billion-to-customers-starting-in-december
 - https://business.inquirer.net/623086/meralco-ordered-to-refund-p1-99b-to-consumers
+
+## 2026-11-29 12:02 PHT | threads | pnu-teacher-training-building-stalled-since-2020 — PUBLISHED LIVE
+
+**Topic:** Philippine Normal University's National Center for Teacher Education building (including the Teachers Education Heritage Campus Laboratory) was funded in 2020 with completion promised by June 2020, but remains unfinished through at least five DPWH Secretaries (Villar, Mercado, Bonoan, Dizon, Lopez). The space shortage forces PNU students, who are training to become the country's next teachers, into online classes every other week. Student group CPAR is demanding DPWH publish the contract, timeline, and expenditures. Governance Comparison / Economic & Utility Reform pillar (public works accountability). Distinct from all recently logged topics (ERC/Meralco refund, OCTA survey, Cayetano foreign-loan oversight, Lacson duplicate-appropriations, Marcoleta disclosure, Visayas grid, BARMM audit, DPWH budget cut/restored, COA findings, Mallillin confirmation, Moody's forecast, SSS pension, GDP/inflation, Romualdez suspension-lift, LandBank graft indictment, VP impeachment-verdict post, export/trade-deficit post) — first post using this specific stalled PNU building as its subject.
+**Angle:** The institution that trains the nation's teachers cannot get its own classrooms built, five DPWH chiefs in a row, despite money being allocated since 2020; the irony of future educators learning online for lack of space.
+**Tagalog beat (fresh, composed for this post):** "Paano matuto ang guro kung wala man lang silid-aralan?" (How can a teacher learn if there isn't even a classroom?) Placement: mid-pivot, right after the irony is stated, before the closer demand line.
+**Fact-check:** PASSED on first attempt. All four claims (2020 funding/June 2020 completion promise, unfinished through 5 DPWH secretaries since 2020, biweekly online classes from space shortage, CPAR's demand for DPWH to publish contract/timeline/expenditures) independently verified by the Gemini + Google Search fact-checker.
+**Published live:** post_id=18050620886684589, url=https://www.threads.com/@thefilipinostandard/post/DgT7RCWFX0h, 479 chars.
+**Sources (verified via WebSearch, 2+ reputable sources):**
+- https://www.philstar.com/nation/2026/11/29/2573376/students-urge-dpwh-probe-unfinished-pnu-buildings
+- https://www.pnu.edu.ph/wp-content/uploads/2025/02/12S-SOW_Revised-as-of-Nov-25-2024_blank.pdf

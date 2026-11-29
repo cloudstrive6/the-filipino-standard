@@ -7060,3 +7060,14 @@ Per the hard rule (max one retry, then stop), publishing nothing this run rather
 **Sources (verified via WebSearch, 2+ reputable sources):**
 - https://www.philstar.com/nation/2026/11/29/2573376/students-urge-dpwh-probe-unfinished-pnu-buildings
 - https://www.pnu.edu.ph/wp-content/uploads/2025/02/12S-SOW_Revised-as-of-Nov-25-2024_blank.pdf
+
+## 2026-11-29 19:02 PHT | threads | ovp-2027-budget-one-minute-no-questions — PUBLISHED LIVE
+
+**Topic:** The Senate approved the Office of the Vice President's proposed P785.204-million budget for fiscal year 2027 in roughly one minute (1:06-1:07 PM, Thursday Nov 26, 2026), with no senator interpellating. Senate Majority Leader Juan Miguel Zubiri moved to end deliberations, citing "parliamentary courtesy" extended to the second-highest official of the land; VP Sara Duterte was present in the session hall. Governance Comparison / Political Commentary pillar (budget scrutiny / legislative accountability). Distinct from all recently logged topics (ERC/Meralco refund, OCTA survey, Cayetano foreign-loan oversight, Lacson duplicate-appropriations, Marcoleta disclosure, Visayas grid, BARMM audit, DPWH budget cut/restored, COA findings, Mallillin confirmation, Moody's forecast, SSS pension, GDP/inflation, Romualdez suspension-lift, LandBank graft indictment, VP impeachment-verdict post, export/trade-deficit post, PNU stalled building) — first post on this specific one-minute, zero-interpellation OVP budget pass.
+**Angle:** Attacks the "parliamentary courtesy" norm, not the Vice President personally: a near-billion-peso national budget cleared without a single question because etiquette outranked scrutiny, contrasted with how ordinary Filipinos get grilled over a single missing receipt.
+**Tagalog beat (fresh, composed for this post):** "Kung hindi ang Senado ang magtatanong, sino pa?" (If not the Senate who will ask, then who?) Placement: mid-pivot, after the contrast line, before the closer verdict.
+**Fact-check:** PASSED on first attempt. All claims (P785.2M/P785.204M OVP 2027 budget figure, one-minute approval this week, no senator interpellating, "parliamentary courtesy" rationale from Zubiri) independently verified by the Gemini + Google Search fact-checker.
+**Published live:** post_id=17975242887188925, url=https://www.threads.com/@thefilipinostandard/post/DgUrST-m-QH, 449 chars.
+**Sources (verified via WebSearch, 2+ reputable sources):**
+- https://www.manilatimes.net/2026/11/26/news/senate-okays-p7852m-ovp-budget-for-2027-in-one-minute/2478479
+- https://www.gmanetwork.com/news/topstories/nation/1010836/senate-approves-proposed-ovp-2027-budget-in-1-minute/story/

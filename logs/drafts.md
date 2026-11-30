@@ -7071,3 +7071,16 @@ Per the hard rule (max one retry, then stop), publishing nothing this run rather
 **Sources (verified via WebSearch, 2+ reputable sources):**
 - https://www.manilatimes.net/2026/11/26/news/senate-okays-p7852m-ovp-budget-for-2027-in-one-minute/2478479
 - https://www.gmanetwork.com/news/topstories/nation/1010836/senate-approves-proposed-ovp-2027-budget-in-1-minute/story/
+
+## 2026-11-30 19:03 PHT | threads | bonifacio-day-flood-control-cases-slow-justice — PUBLISHED LIVE
+
+**Topic:** Hundreds (approx. 800) of protesters gathered at Liwasang Bonifacio in Manila on Nov 30, 2026 (Bonifacio Day) demanding accountability on corruption, braving rain. Contrasted with the formal accountability track: the Ombudsman has filed 79 flood-control corruption cases in court (75 Sandiganbayan, 4 RTC) covering P10.78 billion, naming 67 accused including one sitting senator and four congressmen (reported by Ombudsman Remulla, Nov 6, 2026). Governance Comparison / Political Commentary pillar (anti-corruption accountability, justice-system speed). Distinct from all recently logged topics (ERC/Meralco refund, OCTA survey, Cayetano foreign-loan oversight, Lacson duplicate-appropriations, Marcoleta disclosure, Visayas grid, BARMM audit, DPWH budget cut/restored, COA findings, Mallillin confirmation, Moody's forecast, SSS pension, GDP/inflation, Romualdez suspension-lift, LandBank graft indictment, VP impeachment-verdict post, export/trade-deficit post, PNU stalled building, OVP one-minute budget) — first post on Bonifacio Day protest / flood-control case count.
+**Angle:** Attacks the slowness of the justice system as a structural incentive problem, not any named individual: filing a case is not a conviction, and Sandiganbayan cases can run for years while public patience for accountability (visible today in the rain at Liwasang Bonifacio) runs out faster. Deliberately avoided echoing the protesters' partisan "oust the president" framing, which several outlets reported as part of the rally's demands, to stay non-partisan per brand rules.
+**Tagalog beat (fresh, composed for this post):** "Mabagal ang hustisya, pero mabilis kumalat ang katiwalian." (Justice is slow, but corruption spreads fast.) Placement: closer/verdict line.
+**Fact-check:** First attempt (Bonifacio Day protest + P190B/7,000-item bicam insertion story) FAILED — Gemini/Google Search verifier could not corroborate the bicam insertion figures. Switched to this alternative angle, which PASSED on first try.
+**Published live:** post_id=18111961058356962, url=https://www.threads.com/@thefilipinostandard/post/DgXQLaQEVSW, 494 chars.
+**Sources (verified via WebSearch, 2+ reputable sources):**
+- https://mb.com.ph/2026/11/30/800-protesters-brave-rain-in-bonifacio-day-rally-in-manila
+- https://www.gmanetwork.com/news/topstories/nation/1011190/bonifacio-day-protesters-call-for-higher-wages-denounce-corruption/story/
+- https://tribune.net.ph/2026/11/06/remulla-reports-79-flood-control-cases-filed-before-sandiganbayan
+- https://www.ombudsman.gov.ph/?p=136066

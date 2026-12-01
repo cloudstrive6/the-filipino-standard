@@ -7084,3 +7084,13 @@ Per the hard rule (max one retry, then stop), publishing nothing this run rather
 - https://www.gmanetwork.com/news/topstories/nation/1011190/bonifacio-day-protesters-call-for-higher-wages-denounce-corruption/story/
 - https://tribune.net.ph/2026/11/06/remulla-reports-79-flood-control-cases-filed-before-sandiganbayan
 - https://www.ombudsman.gov.ph/?p=136066
+
+## 2026-12-01 12:05 PHT | threads | NOT PUBLISHED (fact-check API unavailable, stopped per rule)
+**Topic:** Incoming Management Association of the Philippines (MAP) president Rafael Alunan said (philstar, Dec 1, 2026) that corruption is a major deterrent to investment and growth, citing that 87% of people running Philippine government belong to political dynasties. Tied to the nationwide interfaith/Akbayan anti-corruption protests running Dec 1-9, culminating in a Dec 9 EDSA rally for International Anti-Corruption Day (tribune.net.ph, cbcpnews.net, Nov 30, 2026). Governance Comparison / Economic Reform pillar. Distinct from all recently logged topics (no prior post on the MAP/business-investment angle or the Dec 1-9 protest week).
+**Draft (one angle only, never got a content fact-check verdict):** 486 chars, closer line "Angkan ang nagpapasya, bayan ang nagbabayad." (fresh, composed for this post; not reused from the bank).
+**Fact-check:** Both attempts hit the independent Gemini verifier returning HTTP 503 "high demand" after exhausting the script's internal 3-retry backoff (fail-closed by design - no content verdict was ever rendered, for or against). Per the one-retry rule, stopped after the second attempt rather than keep hammering a degraded dependency.
+**Outcome:** NOT PUBLISHED. No image needed (Threads is text-only). Nothing sent live. Topic remains fresh/available for a future run since it was never posted.
+**Sources (verified via WebSearch, 2+ reputable sources):**
+- https://www.philstar.com/headlines/2026/12/01/2573786/addressing-corruption-crucial-reviving-economy
+- https://tribune.net.ph/2026/11/30/church-groups-call-for-nationwide-anti-corruption-protests
+- https://cbcpnews.net/cbcpnews/interfaith-group-calls-for-nationwide-anti-corruption-protests-dec-9-rally/

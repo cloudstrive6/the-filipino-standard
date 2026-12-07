@@ -7106,3 +7106,15 @@ Per the hard rule (max one retry, then stop), publishing nothing this run rather
 - https://www.philstar.com/headlines/2026/12/07/2575094/senate-panel-rejects-jinggoy-budget-insertions
 - https://www.manilatimes.net/2026/12/07/news/%20/senate-rejects-estradas-p1b-budget-amendments/2484567
 - https://tnt.abante.com.ph/2026/12/06/p1b-insertion-ni-jinggoy-sa-2027-budget-ekis-sa-senate-finance-committee-gatchalian/news/
+
+## 2026-12-07 19:02 PHT | threads | NOT PUBLISHED (fact-check API quota exhausted, stopped per rule)
+**Topic:** World Bank's December 2, 2026 Philippines Economic Update cut the 2026 GDP growth forecast to 2.5%, the lowest since the pandemic (down from 3.7% in August), explicitly citing stalled public investment after the flood-control corruption scandal plus external energy shocks from the Middle East war. Economic & Utility Reform / Governance Comparison pillar. Distinct from all recently logged topics (MAP/dynasties draft, Estrada budget-insertion draft, and the earlier-in-year OECD 3.2% and DBCC 3.5-4.5% forecast cuts) - first post on this specific December World Bank update and its 2.5% figure.
+**Angle:** Corruption is no longer an abstract accountability complaint; it is now a line item in an international economic report. Ghost flood-control projects did not just fail to stop floods, they are now officially named as a drag on the whole national economy.
+**Tagalog beat (fresh, composed for this post):** "Hanggang ngayon, tayo ang nagbabayad sa krimeng hindi pa nasisingil." (Until now, we are the ones paying for the crime that hasn't been charged yet.) Placement: closer/verdict line.
+**Fact-check:** FAILED to run (not a content rejection). Independent Gemini verifier returned HTTP 429 "exceeded current quota, check your plan and billing" on two separate full attempts (3 internal retries each, up to 12s backoff), consistent with the same billing/plan quota exhaustion seen in the two prior logged runs today. Per the one-retry rule and the fail-closed design, stopped after the second attempt rather than keep hammering an exhausted dependency.
+**Outcome:** NOT PUBLISHED. Nothing sent live. Topic remains fresh/available for a future run since it was never posted.
+**Sources (verified via WebSearch, 2+ reputable sources):**
+- https://mb.com.ph/2026/12/02/world-bank-slashes-2026-philippine-growth-outlook-to-post-pandemic-low-of-25
+- https://www.rappler.com/business/world-bank-philippines-economic-update-december-2026-edition/
+- https://businessmirror.com.ph/2026/12/03/world-bank-rules-out-rebound-sees-phl-growth-at-2-5/
+- https://www.intellinews.com/world-bank-cuts-philippine-2026-growth-forecast-to-2-5-as-investment-slump-deepens-490668/

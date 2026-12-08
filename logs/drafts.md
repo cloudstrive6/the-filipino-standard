@@ -7118,3 +7118,15 @@ Per the hard rule (max one retry, then stop), publishing nothing this run rather
 - https://www.rappler.com/business/world-bank-philippines-economic-update-december-2026-edition/
 - https://businessmirror.com.ph/2026/12/03/world-bank-rules-out-rebound-sees-phl-growth-at-2-5/
 - https://www.intellinews.com/world-bank-cuts-philippine-2026-growth-forecast-to-2-5-as-investment-slump-deepens-490668/
+
+## 2026-12-08 12:03 PHT | threads | NOT PUBLISHED (fact-check API quota exhausted, stopped per rule)
+**Topic:** The Senate approved the P7.2-trillion 2027 national budget (House Bill 10858 / GAB) on second reading (Dec 7-8, 2026), adding 20.55 billion pesos to education (to 1.346T) and 27.12 billion pesos to health (to 386.15B) versus the House version, while simultaneously flagging over 70 billion pesos in pork-barrel-like insertions still embedded in the same bill (Sen. Lacson pushed a P70.296B realignment cut toward health, education, defense, and foreign-assisted projects). Third reading set for Thursday Dec 11, 2026. Governance Comparison / Political Commentary pillar (budget scrutiny / pork-barrel accountability). Distinct from all recently logged topics (OVP one-minute budget, Bonifacio Day protest/flood-control cases, MAP/dynasties draft, Estrada P1B insertion-while-suspended draft, World Bank 2.5% GDP draft) - first post on this specific P7.2T full-budget second-reading passage and its P70B pork-insertion flag.
+**Angle:** A government can add billions for classrooms and hospitals and still let 70 billion pesos in pork-like insertions ride inside the very same bill, in the very same vote. Attacks the budget-insertion system and the incentive structure that lets "good" and "bad" spending travel together, not any named senator.
+**Tagalog beat (fresh, composed for this post):** "Idinagdag ang pondo. Hindi pa naalis ang pork." (The funding was added. The pork still hasn't been removed.) Placement: mid-pivot, after the contrast line, before the closer verdict.
+**Fact-check:** FAILED to run (not a content rejection). Independent Gemini verifier returned HTTP 429 "exceeded current quota, check your plan and billing" on two separate full attempts (3 internal retries each, up to 12s backoff), consistent with the same billing/plan quota exhaustion seen in the three prior logged runs (Dec 1, Dec 7 x2). Per the one-retry rule and the fail-closed design, stopped after the second attempt rather than keep hammering an exhausted dependency.
+**Outcome:** NOT PUBLISHED. Nothing sent live. Topic remains fresh/available for a future run since it was never posted.
+**Sources (verified via WebSearch, 2+ reputable sources):**
+- https://www.manilatimes.net/2026/12/08/news/senate-approves-p72-t-2027-national-budget-on-second-reading/2485270
+- https://www.philstar.com/headlines/2026/12/08/2575425/budget-nears-senate-ok-p70-billion-pork-cuts-seen
+- https://bworldonline.com/top-stories/2026/12/07/799393/senate-approves-p7-2-trillion-2027-budget-on-second-reading/
+- https://mb.com.ph/2026/12/07/senate-oks-p72-t-national-budget-for-2027-on-2nd-reading

@@ -119,6 +119,14 @@ class Backup(unittest.TestCase):
         self.assertIn("--live", cmd)
         self.assertEqual(self.run_mock.call_args.kwargs["env"]["FACTCHECK_DISABLED"], "false")
 
+    def test_review_approval_allows_extra_notes(self):
+        """Reviewer JSON with notes must still count as approved (2026-12-10 slot misses)."""
+        data = self.data[:2] + [json.dumps({"approved": True, "notes": "facts hold"})]
+        with patch.object(b, "codex", side_effect=data):
+            b.run_backup("threads")
+        self.assertEqual((self.root / "out").read_text(), "reviewed=true\n")
+        self.assertTrue((self.root / "reviewed-tfs.txt").is_file())
+
     def test_review_failure_or_no_research_stops(self):
         for data in [self.data[:2] + ['{"approved":false}'], ['{"skip":true}']]:
             with patch.object(b, "codex", side_effect=data):

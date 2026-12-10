@@ -1,0 +1,26 @@
+name: TFS private relay smoke (no posting)
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: tfs-private-smoke
+  cancel-in-progress: false
+jobs:
+  smoke:
+    if: github.ref == 'refs/heads/main' && github.repository == 'cloudstrive6/the-filipino-standard'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install truststore PyYAML python-dotenv requests cryptography
+      - run: python scripts/_test_subscription_backup.py
+      - name: Simulated quota, fixed relay acknowledgement and independent check
+        env:
+          SUBSCRIPTION_DISPATCH_TOKEN: ${{ secrets.SUBSCRIPTION_DISPATCH_TOKEN }}
+        run: python scripts/subscription_backup.py smoke

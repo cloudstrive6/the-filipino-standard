@@ -23,7 +23,7 @@ permissions:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -51,6 +51,7 @@ jobs:
       # headless flags (--allowedTools / --dangerously-skip-permissions /
       # --max-turns) and OAuth env var name can change between CLI versions.
       - name: Run post agent (DRY RUN unless TFS_LIVE=true)
+        id: primary
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -62,10 +63,31 @@ jobs:
           THREADS_ACCESS_TOKEN: ${{ env.THREADS_ACCESS_TOKEN_FRESH || secrets.THREADS_ACCESS_TOKEN }}
           TFS_LIVE: ${{ vars.TFS_LIVE }}
         run: |
-          claude -p "Read agent/post_agent.md and perform exactly ONE run for PLATFORM=threads. Work FAST with only plain foreground WebSearch (2-4 queries) then write and publish - do NOT use the deep-research skill, the Workflow or Task tools, sub-agents, or background/long-running commands. The TFS_LIVE env var is your live switch: if it is exactly 'true' you MUST publish live (pass --live to publish_direct.py); otherwise run a dry run (omit --live)." \
+          python scripts/subscription_backup.py primary claude -p "Read agent/post_agent.md and perform exactly ONE run for PLATFORM=threads. Work FAST with only plain foreground WebSearch (2-4 queries) then write and publish - do NOT use the deep-research skill, the Workflow or Task tools, sub-agents, or background/long-running commands. The TFS_LIVE env var is your live switch: if it is exactly 'true' you MUST publish live (pass --live to publish_direct.py); otherwise run a dry run (omit --live)." \
             --allowedTools "Bash,WebSearch,Read,Write,Edit,Glob,Grep" \
             --dangerously-skip-permissions \
             --max-turns 60
+
+      - name: Check trusted code and install relay transport on confirmed quota
+        if: steps.primary.outputs.quota == 'true' && github.ref == 'refs/heads/main' && github.repository == 'cloudstrive6/the-filipino-standard'
+        run: |
+          git diff --exit-code --quiet HEAD -- scripts .github
+          python -m pip install cryptography
+      - name: Private research, draft and independent review without publisher credentials
+        id: backup
+        if: steps.primary.outputs.quota == 'true' && github.ref == 'refs/heads/main' && github.repository == 'cloudstrive6/the-filipino-standard'
+        env:
+          SUBSCRIPTION_DISPATCH_TOKEN: ${{ secrets.SUBSCRIPTION_DISPATCH_TOKEN }}
+          RELAY_SOURCE_TOKEN: ${{ github.token }}
+        run: python scripts/subscription_backup.py draft threads
+
+      - name: Existing Threads-only publisher and mandatory independent fact-check
+        if: steps.backup.outputs.reviewed == 'true' && github.ref == 'refs/heads/main' && github.repository == 'cloudstrive6/the-filipino-standard'
+        env:
+          THREADS_ACCESS_TOKEN: ${{ env.THREADS_ACCESS_TOKEN_FRESH || secrets.THREADS_ACCESS_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TFS_LIVE: ${{ vars.TFS_LIVE }}
+        run: python scripts/subscription_backup.py publish
 
       - name: Persist agent memory (drafts + posted log)
         if: always()

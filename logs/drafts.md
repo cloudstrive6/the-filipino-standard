@@ -7163,3 +7163,6 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 - https://newsinfo.inquirer.net/2354346/religious-groups-call-for-unity-in-anti-corruption-rally-on-dec-9
 - https://www.dzrh.com.ph/post/mmda-to-deploy-personnel-for-anti-corruption-rally-at-edsa-people-power-monument
 - https://philstarlife.com/news-and-views/349882-what-to-know-about-dec-9-anti-corruption-rally
+
+## 2026-12-14 PHT | threads | NOT PUBLISHED (no fresh, verifiable item)
+**Outcome:** 3 WebSearch queries returned nothing dated within ~24h (latest items Jul-Sep 2026). Per rule, nothing published.

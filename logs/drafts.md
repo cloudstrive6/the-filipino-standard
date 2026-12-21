@@ -7196,3 +7196,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 
 ## 2026-12-21 PHT | threads | NOT PUBLISHED (no fresh, verifiable item)
 **Outcome:** 2 WebSearch queries found nothing within ~24h (latest: Meralco Dec 11 rate, Dec 15 bicam budget headline; rest Jun-Oct 2026). Per rule, nothing published.
+
+## 2026-12-21 PHT (evening) | threads | NOT PUBLISHED (fact-check gate unavailable)
+**Topic:** CBCP Garcera: Filipino resilience is no excuse for injustice, neglect, corruption. **Tagalog beat:** "Matatag tayo, pero hindi iyon dahilan para magtiis." (opening_hook)
+**Outcome:** Draft ready, but the Gemini fact-check returned HTTP 429 (quota) on 3 retries, so the gate failed closed and nothing was posted.
+**Sources:** https://www.gmanetwork.com/news/topstories/nation/1013302/cbcp-filipino-families-resilience-must-not-excuse-injustice-corruption/story/ ; https://mb.com.ph/article/10949380/philippines/national/cbcp-to-govt-leaders-filipino-resilience-is-no-excuse-for-corruption-injustice (headline only, page 403)

@@ -37,16 +37,16 @@ def api(repo, path, token, payload=None, download=False):
         raise RuntimeError("Worker transport HTTP " + str(e.code)) from None
 
 
-def ask(prompt, images=(), search=False, timeout=360):
+def ask(prompt, images=(), search=False, timeout=360, order=None):
     try:
-        return _ask(prompt, images, search, timeout)
+        return _ask(prompt, images, search, timeout, order)
     except RuntimeError:
         raise
     except Exception as exc:
         raise RuntimeError("Private worker transport failed: " + type(exc).__name__) from None
 
 
-def _ask(prompt, images, search, timeout):
+def _ask(prompt, images, search, timeout, order=None):
     from cryptography.hazmat.primitives import hashes, serialization
     from cryptography.hazmat.primitives.asymmetric import padding
     from cryptography.hazmat.primitives.ciphers.aead import AESGCM
@@ -58,7 +58,8 @@ def _ask(prompt, images, search, timeout):
     wrapped = serialization.load_pem_public_key(PUB).encrypt(key, padding.OAEP(
         mgf=padding.MGF1(hashes.SHA256()), algorithm=hashes.SHA256(), label=None))
     body = json.dumps({"prompt":prompt,"images":[b64(Path(p).read_bytes()) for p in images],
-                       "search":bool(search)}, ensure_ascii=False).encode()
+                       "search":bool(search), **({"order":list(order)} if order else {})},
+                      ensure_ascii=False).encode()
     if len(body)>70_000_000:
         raise RuntimeError("Oversized input. Split the review set.")
     nonce = secrets.token_bytes(12)

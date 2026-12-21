@@ -68,13 +68,13 @@ class Backup(unittest.TestCase):
     def test_private_worker_has_no_publisher_credentials(self):
         with patch("private_relay.ask", return_value="OK") as ask:
             self.assertEqual(b.codex("test"), "OK")
-            ask.assert_called_once_with("test", search=False, timeout=360)
+            ask.assert_called_once_with("test", search=False, timeout=360, order=["codex", "grok"])
             self.run_mock.assert_not_called()
 
     def test_research_only(self):
         with patch("private_relay.ask", return_value="OK") as ask:
             self.assertEqual(b.codex("test", research=True), "OK")
-            ask.assert_called_once_with("test", search=True, timeout=360)
+            ask.assert_called_once_with("test", search=True, timeout=360, order=["codex", "grok"])
         with patch("private_relay.ask", side_effect=RuntimeError("missing search proof")), self.assertRaises(b.Hold):
             b.codex("test", research=True)
 
@@ -118,6 +118,25 @@ class Backup(unittest.TestCase):
         self.assertIn("threads", cmd)
         self.assertIn("--live", cmd)
         self.assertEqual(self.run_mock.call_args.kwargs["env"]["FACTCHECK_DISABLED"], "false")
+
+    def test_research_must_cite_todays_headline_list(self):
+        news = self.root / "news.md"
+        news.write_text("- 2026-12-21 | Feed | Headline | " + self.urls[0] + "\n", encoding="utf8")
+        with patch.dict(os.environ, {"TFS_FRESH_NEWS": str(news)}):
+            with patch.object(b, "codex", side_effect=self.data):
+                b.run_backup("threads")
+            self.assertEqual((self.root / "out").read_text(), "reviewed=true\n")
+            (self.root / "out").unlink()
+            news.write_text("- 2026-12-21 | Feed | Other | https://elsewhere.example/x\n", encoding="utf8")
+            with patch.object(b, "codex", side_effect=self.data), self.assertRaises(b.Hold):
+                b.run_backup("threads")
+            news.write_text("- 2026-12-21 | Feed | Headline | " + self.urls[0] + "/more\n", encoding="utf8")
+            with patch.object(b, "codex", side_effect=self.data), self.assertRaises(b.Hold):
+                b.run_backup("threads")
+            news.unlink()
+            with patch.object(b, "codex", side_effect=self.data), self.assertRaises(b.Hold):
+                b.run_backup("threads")
+        self.assertFalse((self.root / "out").exists())
 
     def test_review_approval_allows_extra_notes(self):
         """Reviewer JSON with notes must still count as approved (2026-12-10 slot misses)."""

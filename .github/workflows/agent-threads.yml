@@ -66,6 +66,7 @@ jobs:
         id: primary
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          BASH_DEFAULT_TIMEOUT_MS: "600000"  # the fact-check may take up to 270 s; the default is 120 s
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           POSTFORME_API_KEY: ${{ !inputs.dry_run && secrets.POSTFORME_API_KEY || '' }}
           POSTFORME_PROJECT_ID: ${{ !inputs.dry_run && secrets.POSTFORME_PROJECT_ID || '' }}

@@ -127,6 +127,9 @@ def _ask(model: str, key: str, caption: str, deadline: float, logger=None):
                 headers={"x-goog-api-key": key, "Content-Type": "application/json"},
                 json=body, timeout=min(_CALL_TIMEOUT, left),
             )
+        except requests.Timeout as e:
+            # a hanging model would eat the whole budget on retries (2026-12-22): go to the next one
+            return None, f"FACT-CHECK ERROR (fail-closed): timed out: {e}", True
         except requests.RequestException as e:
             r, last_err = None, f"request error: {e}"
         else:

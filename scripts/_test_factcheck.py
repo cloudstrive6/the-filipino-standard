@@ -60,6 +60,7 @@ def hang(url, timeout=None, **k):
 fc.requests.post = hang
 assert not fc.check_caption("x")[0]
 assert clock[0] <= fc._TOTAL_BUDGET, "a hanging API must not outlast the budget"
+assert len(calls) == len(fc.MODELS) and min(calls) >= 45, "one try each, with real time left for the last model"
 os.environ["GEMINI_API_KEY"] = ""
 assert not run()[0]
 print("factcheck tests: OK")

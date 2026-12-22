@@ -7216,3 +7216,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 > 
 > Accountability should not depend on someone happening to notice.
 **Sources:** https://newsinfo.inquirer.net/2361567/10-dpwh-engineers-to-be-dismissed-in-january-over-fraudulent-practices ; https://net25.com/news/dpwh-project-engineers-fake-photos-project-monitoring (Nov 26) ; https://cauayan.bomboradyo.com/dpwh-chief-planong-sibakin-ang-10-project-engineer-dahil-sa-iregularidad-sa-proyekto/ (Nov 26)
+
+## 2026-12-22 19:04 PHT | threads | PUBLISHED LIVE
+**Topic:** BSP and SEC launch the VASP-CASP Coordinated Supervision Framework for crypto oversight (no new powers or licensing rules). **Hook:** "One crypto app can be a wallet, a payment channel and an investment platform. So who watches it?" **Tagalog beat:** "Kapag naipit ang pera mo, kanino ka lalapit?" (mid_pivot)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhP5vmIkWz1
+**Sources:** https://context.ph/2026/12/22/regulators-step-up-oversight-of-digital-asset-activities/ ; https://bitpinas.com/regulation/bsp-sec-vasp-casp-framework

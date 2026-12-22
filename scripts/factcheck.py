@@ -11,7 +11,8 @@ CLI (for testing):
   py factcheck.py --caption "..."        -> prints findings; exit 0 = PASS, 2 = FAIL
   py factcheck.py --caption-file post.txt
 
-Env (.env): GEMINI_API_KEY  (optional FACTCHECK_MODEL, default gemini-3.8-flash)
+Env (.env): GEMINI_API_KEY  (optional FACTCHECK_MODEL, default gemini-3.8-flash;
+                             FALLBACK_MODEL is asked when that one stays overloaded)
 """
 from __future__ import annotations
 
@@ -30,7 +31,9 @@ from dotenv import load_dotenv
 # Transient HTTP statuses worth retrying (overload / rate-limit / gateway).
 # Everything else is treated as a hard fail (fail-closed).
 _TRANSIENT = {408, 429, 500, 502, 503, 504}
-_RETRY_DELAYS = (2, 5, 12)  # 1 initial try + 3 retries; ~19s worst-case added
+_RETRY_DELAYS = (2, 5, 12)  # 1 initial try + 3 retries; ~19s worst-case added, per model
+DEFAULT_MODEL = "gemini-3.8-flash"  # gemini-2.5-flash is closed to newer projects (404)
+FALLBACK_MODEL = "gemini-3.6-flash"
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 ENV_PATH = PROJECT_ROOT / ".env"
@@ -43,6 +46,8 @@ _PROMPT = (
     "events, agencies, bills, court rulings, and any attributed quote. Confirm "
     "each is accurate and current.\n\n"
     "Rules:\n"
+    "- Run at least one Google Search before you answer, even for claims you "
+    "already know. Never answer from memory.\n"
     "- If any load-bearing claim is false, fabricated, mis-stated, or you cannot "
     "find independent corroboration, the post FAILS.\n"
     "- Opinion, framing, and rhetoric are fine - you judge FACTS only.\n"
@@ -62,7 +67,41 @@ def check_caption(caption: str, logger=None) -> tuple[bool, str]:
     key = (os.environ.get("GEMINI_API_KEY") or "").strip()
     if not key:
         return False, "FACT-CHECK ERROR: GEMINI_API_KEY missing (fail-closed)."
-    model = (os.environ.get("FACTCHECK_MODEL") or "").strip() or "gemini-3.8-flash"  # 2.5 is closed to newer projects (404)
+    model = (os.environ.get("FACTCHECK_MODEL") or "").strip() or DEFAULT_MODEL
+    r, err, transient = _ask(model, key, caption, logger)
+    if transient and model != FALLBACK_MODEL:
+        if logger is not None:
+            logger.warning("Fact-check model %s stayed unavailable; asking %s.", model, FALLBACK_MODEL)
+        model = FALLBACK_MODEL
+        r, err, _ = _ask(model, key, caption, logger)
+    if r is None:
+        return False, err
+    try:
+        return _judge(r.json(), model)
+    except (KeyError, IndexError, ValueError, TypeError, AttributeError) as e:
+        return False, f"FACT-CHECK ERROR parsing response (fail-closed): {e}"
+
+
+def _judge(data: dict, model: str) -> tuple[bool, str]:
+    """PASS only on a finished answer that searched and whose first line is the verdict."""
+    cand = data["candidates"][0]
+    text = "".join(p.get("text", "") for p in cand["content"]["parts"] if not p.get("thought")).strip()
+    if not text:
+        return False, "FACT-CHECK ERROR: empty response (fail-closed)."
+    if cand.get("finishReason") != "STOP":
+        return False, f"FACT-CHECK ERROR: unfinished answer, {cand.get('finishReason')} (fail-closed).\n{text}"
+    searches = [q for q in (cand.get("groundingMetadata") or {}).get("webSearchQueries") or [] if q.strip()]
+    first = text.splitlines()[0].replace("*", "").strip().upper()
+    report = f"{text}\n(checked by {model}, {len(searches)} searches)"
+    if first == "VERDICT: PASS" and not searches:
+        return False, f"FACT-CHECK ERROR: passed without a search (fail-closed).\n{report}"
+    # a FAIL anywhere wins, however it is formatted
+    passed = first == "VERDICT: PASS" and "VERDICT: FAIL" not in text.upper().replace("*", "")
+    return passed, report
+
+
+def _ask(model: str, key: str, caption: str, logger=None):
+    """Return (response, error, transient): the response only on HTTP 200."""
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {
         "contents": [{"parts": [{"text": _PROMPT.format(caption=caption)}]}],
@@ -84,10 +123,10 @@ def check_caption(caption: str, logger=None) -> tuple[bool, str]:
             r, last_err = None, f"request error: {e}"
         else:
             if r.status_code == 200:
-                break
+                return r, "", False
             if r.status_code not in _TRANSIENT:
                 # Non-transient (e.g. 400/401/403) - no point retrying.
-                return False, f"FACT-CHECK ERROR HTTP {r.status_code} (fail-closed): {r.text[:400]}"
+                return None, f"FACT-CHECK ERROR HTTP {r.status_code} (fail-closed): {r.text[:400]}", False
             last_err = f"HTTP {r.status_code}: {r.text[:200]}"
         if attempt < len(_RETRY_DELAYS):
             if logger is not None:
@@ -95,18 +134,7 @@ def check_caption(caption: str, logger=None) -> tuple[bool, str]:
                                last_err, attempt + 1, len(_RETRY_DELAYS), _RETRY_DELAYS[attempt])
             time.sleep(_RETRY_DELAYS[attempt])
         else:
-            return False, f"FACT-CHECK ERROR after {len(_RETRY_DELAYS)} retries (fail-closed): {last_err}"
-    try:
-        data = r.json()
-        parts = data["candidates"][0]["content"]["parts"]
-        text = "".join(p.get("text", "") for p in parts).strip()
-    except (KeyError, IndexError, ValueError, TypeError) as e:
-        return False, f"FACT-CHECK ERROR parsing response (fail-closed): {e}"
-    if not text:
-        return False, "FACT-CHECK ERROR: empty response (fail-closed)."
-    upper = text.upper()
-    passed = ("VERDICT: PASS" in upper) and ("VERDICT: FAIL" not in upper)
-    return passed, text
+            return None, f"FACT-CHECK ERROR after {len(_RETRY_DELAYS)} retries (fail-closed): {last_err}", True
 
 
 def main() -> int:

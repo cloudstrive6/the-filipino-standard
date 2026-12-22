@@ -7201,3 +7201,18 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** CBCP Garcera: Filipino resilience is no excuse for injustice, neglect, corruption. **Tagalog beat:** "Matatag tayo, pero hindi iyon dahilan para magtiis." (opening_hook)
 **Outcome:** Draft ready, but the Gemini fact-check returned HTTP 429 (quota) on 3 retries, so the gate failed closed and nothing was posted.
 **Sources:** https://www.gmanetwork.com/news/topstories/nation/1013302/cbcp-filipino-families-resilience-must-not-excuse-injustice-corruption/story/ ; https://mb.com.ph/article/10949380/philippines/national/cbcp-to-govt-leaders-filipino-resilience-is-no-excuse-for-corruption-injustice (headline only, page 403)
+
+## 2026-12-22 PHT | threads | NOT PUBLISHED (fact-check gate unavailable)
+**Topic:** DPWH says at least 10 project engineers will be dismissed in January 2027 over reused/fake project photos. **Hook:** "Same project photos, submitted again and again as proof of progress." **Tagalog beat:** "Kung kinopyang litrato ang patunay, ano ang totoong natapos?" (mid_pivot)
+**Outcome:** Live run; Gemini fact-check returned HTTP 429 (quota exceeded) on the initial call and 3 retries, so the gate failed closed and nothing was posted. Same error as the 2026-12-21 evening run: operator should check the Gemini API quota/billing.
+**Draft:**
+> Same project photos, submitted again and again as proof of progress.
+> 
+> DPWH says at least 10 project engineers will be dismissed in January 2027 over it.
+> 
+> Kung kinopyang litrato ang patunay, ano ang totoong natapos?
+> 
+> Firing them is a start. The fix is a system that rejects a reused photo the moment it is uploaded, checks location and date, and shows the public the same evidence.
+> 
+> Accountability should not depend on someone happening to notice.
+**Sources:** https://newsinfo.inquirer.net/2361567/10-dpwh-engineers-to-be-dismissed-in-january-over-fraudulent-practices ; https://net25.com/news/dpwh-project-engineers-fake-photos-project-monitoring (Nov 26) ; https://cauayan.bomboradyo.com/dpwh-chief-planong-sibakin-ang-10-project-engineer-dahil-sa-iregularidad-sa-proyekto/ (Nov 26)

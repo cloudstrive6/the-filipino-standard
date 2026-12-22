@@ -12,7 +12,7 @@ CLI (for testing):
   py factcheck.py --caption-file post.txt
 
 Env (.env): GEMINI_API_KEY  (optional FACTCHECK_MODEL, default gemini-3.8-flash;
-                             FALLBACK_MODEL is asked when that one stays overloaded)
+                             the other MODELS are asked in turn while one stays overloaded)
 """
 from __future__ import annotations
 
@@ -31,9 +31,11 @@ from dotenv import load_dotenv
 # Transient HTTP statuses worth retrying (overload / rate-limit / gateway).
 # Everything else is treated as a hard fail (fail-closed).
 _TRANSIENT = {408, 429, 500, 502, 503, 504}
-_RETRY_DELAYS = (2, 5, 12)  # 1 initial try + 3 retries; ~19s worst-case added, per model
-DEFAULT_MODEL = "gemini-3.8-flash"  # gemini-2.5-flash is closed to newer projects (404)
-FALLBACK_MODEL = "gemini-3.6-flash"
+_RETRY_DELAYS = (3, 8)  # 1 initial try + 2 retries, per model
+# gemini-2.5-flash is closed to newer projects (404). Overloads (503) come in spikes, so ask the next one.
+MODELS = ("gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite")
+_CALL_TIMEOUT = 75
+_TOTAL_BUDGET = 270  # seconds for the whole check, so a hanging API cannot outlast the caller
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 ENV_PATH = PROJECT_ROOT / ".env"
@@ -67,15 +69,18 @@ def check_caption(caption: str, logger=None) -> tuple[bool, str]:
     key = (os.environ.get("GEMINI_API_KEY") or "").strip()
     if not key:
         return False, "FACT-CHECK ERROR: GEMINI_API_KEY missing (fail-closed)."
-    model = (os.environ.get("FACTCHECK_MODEL") or "").strip() or DEFAULT_MODEL
-    r, err, transient = _ask(model, key, caption, logger)
-    if transient and model != FALLBACK_MODEL:
-        if logger is not None:
-            logger.warning("Fact-check model %s stayed unavailable; asking %s.", model, FALLBACK_MODEL)
-        model = FALLBACK_MODEL
-        r, err, _ = _ask(model, key, caption, logger)
+    chosen = (os.environ.get("FACTCHECK_MODEL") or "").strip()
+    deadline = time.monotonic() + _TOTAL_BUDGET
+    errors = []
+    for model in ([chosen] if chosen else []) + [m for m in MODELS if m != chosen]:
+        r, err, transient = _ask(model, key, caption, deadline, logger)
+        if r is not None:
+            break
+        errors.append(f"{model}: {err}")
+        if not transient:
+            break
     if r is None:
-        return False, err
+        return False, "\n".join(errors)
     try:
         return _judge(r.json(), model)
     except (KeyError, IndexError, ValueError, TypeError, AttributeError) as e:
@@ -100,7 +105,7 @@ def _judge(data: dict, model: str) -> tuple[bool, str]:
     return passed, report
 
 
-def _ask(model: str, key: str, caption: str, logger=None):
+def _ask(model: str, key: str, caption: str, deadline: float, logger=None):
     """Return (response, error, transient): the response only on HTTP 200."""
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {
@@ -111,13 +116,16 @@ def _ask(model: str, key: str, caption: str, logger=None):
     # outage doesn't needlessly block a good post. Still FAIL-CLOSED: if every
     # attempt fails, we refuse to publish.
     r = None
-    last_err = ""
+    last_err = "no time left"
     for attempt in range(len(_RETRY_DELAYS) + 1):
+        left = deadline - time.monotonic()
+        if left < 5:
+            break
         try:
             r = requests.post(
                 url,
                 headers={"x-goog-api-key": key, "Content-Type": "application/json"},
-                json=body, timeout=120,
+                json=body, timeout=min(_CALL_TIMEOUT, left),
             )
         except requests.RequestException as e:
             r, last_err = None, f"request error: {e}"
@@ -133,8 +141,7 @@ def _ask(model: str, key: str, caption: str, logger=None):
                 logger.warning("Fact-check transient error (%s); retry %d/%d in %ds...",
                                last_err, attempt + 1, len(_RETRY_DELAYS), _RETRY_DELAYS[attempt])
             time.sleep(_RETRY_DELAYS[attempt])
-        else:
-            return None, f"FACT-CHECK ERROR after {len(_RETRY_DELAYS)} retries (fail-closed): {last_err}", True
+    return None, f"FACT-CHECK ERROR after retries (fail-closed): {last_err}", True
 
 
 def main() -> int:

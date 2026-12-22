@@ -93,6 +93,7 @@ jobs:
           out="$(python scripts/factcheck.py --caption "Cebu City has been the capital city of the Philippines since 2020." || true)"
           echo "$out"
           echo "$out" | grep -qi "VERDICT: FAIL"
+          if echo "$out" | grep -qE "FACT-CHECK ERROR|, 0 searches"; then exit 1; fi
 
       - name: Check trusted code and install relay transport on confirmed quota
         if: steps.primary.outputs.quota == 'true' && github.ref == 'refs/heads/main' && github.repository == 'cloudstrive6/the-filipino-standard'

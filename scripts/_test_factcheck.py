@@ -41,10 +41,25 @@ assert not run(R(200, {"candidates": [{"finishReason": "SAFETY"}]}))[0]
 
 ok, _, urls = run(R(404))
 assert not ok and len(urls) == 1, "a hard error is not retried"
-ok, _, urls = run(*[R(503)] * 4, ans("VERDICT: PASS\n- ok"))
-assert ok and fc.DEFAULT_MODEL in urls[0] and fc.FALLBACK_MODEL in urls[4]
-ok, report, urls = run(*[R(503)] * 8)
-assert not ok and len(urls) == 8 and "503" in report
+ok, _, urls = run(*[R(503)] * 3, ans("VERDICT: PASS\n- ok"))
+assert ok and fc.MODELS[0] in urls[0] and fc.MODELS[1] in urls[3]
+ok, report, urls = run(*[R(503)] * 9)
+assert not ok and len(urls) == 9 and all(m in report for m in fc.MODELS)
+
+clock = [0.0]
+fc.time.monotonic = lambda: clock[0]
+calls = []
+
+
+def hang(url, timeout=None, **k):
+    calls.append(timeout)
+    clock[0] += timeout
+    raise fc.requests.Timeout("hung")
+
+
+fc.requests.post = hang
+assert not fc.check_caption("x")[0]
+assert clock[0] <= fc._TOTAL_BUDGET, "a hanging API must not outlast the budget"
 os.environ["GEMINI_API_KEY"] = ""
 assert not run()[0]
 print("factcheck tests: OK")

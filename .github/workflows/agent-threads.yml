@@ -82,12 +82,17 @@ jobs:
             --max-turns 60
 
       # Dry runs never post, so publish_direct skips its fact-check. Probe the fact-check key and quota here instead
-      # (1 Gemini call). Its quota ran out 2026-12-01 to 12-09 and stopped every post.
+      # (2 Gemini calls: a true claim must pass, a false one must get a real FAIL verdict, not an error).
+      # Its quota ran out 2026-12-01 to 12-09 and stopped every post.
       - name: Fact-check quota probe (dry run only)
         if: inputs.dry_run
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python scripts/factcheck.py --caption "Manila is the capital city of the Philippines."
+        run: |
+          python scripts/factcheck.py --caption "Manila is the capital city of the Philippines."
+          out="$(python scripts/factcheck.py --caption "Cebu City has been the capital city of the Philippines since 2020." || true)"
+          echo "$out"
+          echo "$out" | grep -qi "VERDICT: FAIL"
 
       - name: Check trusted code and install relay transport on confirmed quota
         if: steps.primary.outputs.quota == 'true' && github.ref == 'refs/heads/main' && github.repository == 'cloudstrive6/the-filipino-standard'

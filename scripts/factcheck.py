@@ -11,7 +11,7 @@ CLI (for testing):
   py factcheck.py --caption "..."        -> prints findings; exit 0 = PASS, 2 = FAIL
   py factcheck.py --caption-file post.txt
 
-Env (.env): GEMINI_API_KEY  (optional FACTCHECK_MODEL, default gemini-2.5-flash)
+Env (.env): GEMINI_API_KEY  (optional FACTCHECK_MODEL, default gemini-3.8-flash)
 """
 from __future__ import annotations
 
@@ -62,7 +62,7 @@ def check_caption(caption: str, logger=None) -> tuple[bool, str]:
     key = (os.environ.get("GEMINI_API_KEY") or "").strip()
     if not key:
         return False, "FACT-CHECK ERROR: GEMINI_API_KEY missing (fail-closed)."
-    model = (os.environ.get("FACTCHECK_MODEL") or "").strip() or "gemini-2.5-flash"
+    model = (os.environ.get("FACTCHECK_MODEL") or "").strip() or "gemini-3.8-flash"  # 2.5 is closed to newer projects (404)
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {
         "contents": [{"parts": [{"text": _PROMPT.format(caption=caption)}]}],

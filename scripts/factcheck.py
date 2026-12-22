@@ -35,6 +35,7 @@ _RETRY_DELAYS = (3, 8)  # 1 initial try + 2 retries, per model
 # gemini-2.5-flash is closed to newer projects (404). Overloads (503) come in spikes, so ask the next one.
 MODELS = ("gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite")
 _CALL_TIMEOUT = 75
+_NO_SEARCH = "FACT-CHECK ERROR: passed without a search (fail-closed)."
 _TOTAL_BUDGET = 270  # seconds for the whole check, so a hanging API cannot outlast the caller
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -73,18 +74,21 @@ def check_caption(caption: str, logger=None) -> tuple[bool, str]:
     deadline = time.monotonic() + _TOTAL_BUDGET
     errors = []
     for model in ([chosen] if chosen else []) + [m for m in MODELS if m != chosen]:
-        r, err, transient = _ask(model, key, caption, deadline, logger)
-        if r is not None:
-            break
+        for _ in range(2):  # a pass without a search is asked once more, then the next model is asked
+            r, err, transient = _ask(model, key, caption, deadline, logger)
+            if r is None:
+                break
+            try:
+                passed, report = _judge(r.json(), model)
+            except (KeyError, IndexError, ValueError, TypeError, AttributeError) as e:
+                return False, f"FACT-CHECK ERROR parsing response (fail-closed): {e}"
+            if not report.startswith(_NO_SEARCH):
+                return passed, report
+            err, transient = report, True
         errors.append(f"{model}: {err}")
         if not transient:
             break
-    if r is None:
-        return False, "\n".join(errors)
-    try:
-        return _judge(r.json(), model)
-    except (KeyError, IndexError, ValueError, TypeError, AttributeError) as e:
-        return False, f"FACT-CHECK ERROR parsing response (fail-closed): {e}"
+    return False, "\n".join(errors)
 
 
 def _judge(data: dict, model: str) -> tuple[bool, str]:
@@ -99,7 +103,7 @@ def _judge(data: dict, model: str) -> tuple[bool, str]:
     first = text.splitlines()[0].replace("*", "").strip().upper()
     report = f"{text}\n(checked by {model}, {len(searches)} searches)"
     if first == "VERDICT: PASS" and not searches:
-        return False, f"FACT-CHECK ERROR: passed without a search (fail-closed).\n{report}"
+        return False, f"{_NO_SEARCH}\n{report}"
     # a FAIL anywhere wins, however it is formatted
     passed = first == "VERDICT: PASS" and "VERDICT: FAIL" not in text.upper().replace("*", "")
     return passed, report

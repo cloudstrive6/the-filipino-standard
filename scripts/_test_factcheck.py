@@ -31,7 +31,13 @@ os.environ.pop("FACTCHECK_MODEL", None)
 assert run(ans("VERDICT: PASS\n- ok"))[0]
 assert run(ans("**VERDICT: PASS**\n- ok"))[0]
 assert not run(ans("VERDICT: FAIL\n- no"))[0]
-assert not run(ans("VERDICT: PASS\n- ok", searches=()))[0], "a pass from memory must not count"
+lazy = ans("VERDICT: PASS\n- ok", searches=())
+ok, _, urls = run(*[lazy] * 6)
+assert not ok and len(urls) == 6, "a pass from memory must not count, from any model"
+assert run(lazy, ans("VERDICT: PASS\n- ok"))[0]
+assert not run(lazy, ans("VERDICT: FAIL\n- no"))[0], "a real FAIL is final"
+ok, _, urls = run(ans("VERDICT: FAIL\n- no"))
+assert not ok and len(urls) == 1, "a FAIL is never re-asked"
 assert not run(ans("VERDICT: PASS\n- ok", finish="MAX_TOKENS"))[0]
 assert not run(ans('The post says "VERDICT: PASS".\nVERDICT: **FAIL**'))[0]
 assert not run(ans("VERDICT: PASS\nVERDICT: **FAIL**"))[0]

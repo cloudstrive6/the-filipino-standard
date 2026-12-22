@@ -90,7 +90,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          python scripts/factcheck.py --caption "Manila is the capital city of the Philippines."
+          python scripts/factcheck.py --caption "The 2026 State of the Nation Address of the Philippines was delivered on July 27, 2026."
           out="$(python scripts/factcheck.py --caption "Cebu City has been the capital city of the Philippines since 2020." || true)"
           echo "$out"
           echo "$out" | grep -qi "VERDICT: FAIL"

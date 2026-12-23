@@ -7221,3 +7221,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** BSP and SEC launch the VASP-CASP Coordinated Supervision Framework for crypto oversight (no new powers or licensing rules). **Hook:** "One crypto app can be a wallet, a payment channel and an investment platform. So who watches it?" **Tagalog beat:** "Kapag naipit ang pera mo, kanino ka lalapit?" (mid_pivot)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhP5vmIkWz1
 **Sources:** https://context.ph/2026/12/22/regulators-step-up-oversight-of-digital-asset-activities/ ; https://bitpinas.com/regulation/bsp-sec-vasp-casp-framework
+
+## 2026-12-23 12:03 PHT | threads | PUBLISHED LIVE
+**Topic:** Medical aid in the 2027 bicam budget: P24B (NEP), P20B (Senate), P40B (bicam), vs P51.6B in 2026; watchdogs call it "soft pork" and weigh an SC challenge. **Hook:** "Medical aid in the 2027 budget: P24B in the Palace proposal..." **Tagalog beat:** "Bakit kailangan pang lumapit para lang magpagamot?" (mid_pivot)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhRuZfXgIZC
+**Sources:** https://www.philstar.com/headlines/2026/12/22/2578486/ejercito-defends-2027-budget-rift-watchdogs-deepens ; https://newsinfo.inquirer.net/2361988/watchdogs-eye-sc-challenge-as-bicam-raises-ayuda-to-p200-9-billion ; https://www.gmanetwork.com/news/topstories/nation/1013471/bicam-signs-proposed-p7-2-trillion-budget-for-2027/story/

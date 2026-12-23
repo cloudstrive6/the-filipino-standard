@@ -7226,3 +7226,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** Medical aid in the 2027 bicam budget: P24B (NEP), P20B (Senate), P40B (bicam), vs P51.6B in 2026; watchdogs call it "soft pork" and weigh an SC challenge. **Hook:** "Medical aid in the 2027 budget: P24B in the Palace proposal..." **Tagalog beat:** "Bakit kailangan pang lumapit para lang magpagamot?" (mid_pivot)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhRuZfXgIZC
 **Sources:** https://www.philstar.com/headlines/2026/12/22/2578486/ejercito-defends-2027-budget-rift-watchdogs-deepens ; https://newsinfo.inquirer.net/2361988/watchdogs-eye-sc-challenge-as-bicam-raises-ayuda-to-p200-9-billion ; https://www.gmanetwork.com/news/topstories/nation/1013471/bicam-signs-proposed-p7-2-trillion-budget-for-2027/story/
+
+## 2026-12-23 19:04 PHT | threads | PUBLISHED LIVE
+**Topic:** SC ruled for an OFW household worker in Saudi Arabia on unpaid salaries (SAR 20,582, about P351,000); blank-dated pay card rejected; burden of proving payment on employer side. **Hook:** "A signed pay card is not proof of payment if it looks made up." **Tagalog beat:** "Sweldong pinaghirapan, bakit ang manggagawa pa ang kailangang maghabol nang ganito katagal?" (closing_line)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhSemeNFTOR
+**Sources:** https://www.philstar.com/headlines/2026/12/23/2578691/supreme-court-orders-recruitment-agencies-pay-ofws-unpaid-salaries ; https://bworldonline.com/labor-and-management/2026/12/23/803225/supreme-court-rules-in-favor-of-ofw-in-unpaid-wages-case/ (search listing only, page returned 403)

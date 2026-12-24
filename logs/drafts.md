@@ -7231,3 +7231,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** SC ruled for an OFW household worker in Saudi Arabia on unpaid salaries (SAR 20,582, about P351,000); blank-dated pay card rejected; burden of proving payment on employer side. **Hook:** "A signed pay card is not proof of payment if it looks made up." **Tagalog beat:** "Sweldong pinaghirapan, bakit ang manggagawa pa ang kailangang maghabol nang ganito katagal?" (closing_line)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhSemeNFTOR
 **Sources:** https://www.philstar.com/headlines/2026/12/23/2578691/supreme-court-orders-recruitment-agencies-pay-ofws-unpaid-salaries ; https://bworldonline.com/labor-and-management/2026/12/23/803225/supreme-court-rules-in-favor-of-ofw-in-unpaid-wages-case/ (search listing only, page returned 403)
+
+## 2026-12-24 12:05 PHT | threads | PUBLISHED LIVE
+**Topic:** EO 132 suspends LPG and kerosene excise taxes for the third time in 2026 (P3.30/kg LPG, about P37 per 11-kg tank; P5.60/L kerosene; up to three months, ends sooner if Dubai crude averages below $80). **Hook:** "Excise tax on LPG and kerosene is suspended again, the third time this year." **Tagalog beat:** "Ginhawang may taning ang tawag dito." (mid_pivot)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhUTcmHlVDu
+**Sources:** https://newsinfo.inquirer.net/2362796/marcos-suspends-lpg-kerosene-excise-taxes-for-3rd-time ; https://www.sunstar.com.ph/manila/marcos-suspends-excise-tax-on-lpg-kerosene-for-3-months ; https://www.gmanetwork.com/news/money/economy/1013584/marcos-temporarily-halts-excise-taxes-on-lpg-kerosene/story/

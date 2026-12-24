@@ -7236,3 +7236,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** EO 132 suspends LPG and kerosene excise taxes for the third time in 2026 (P3.30/kg LPG, about P37 per 11-kg tank; P5.60/L kerosene; up to three months, ends sooner if Dubai crude averages below $80). **Hook:** "Excise tax on LPG and kerosene is suspended again, the third time this year." **Tagalog beat:** "Ginhawang may taning ang tawag dito." (mid_pivot)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhUTcmHlVDu
 **Sources:** https://newsinfo.inquirer.net/2362796/marcos-suspends-lpg-kerosene-excise-taxes-for-3rd-time ; https://www.sunstar.com.ph/manila/marcos-suspends-excise-tax-on-lpg-kerosene-for-3-months ; https://www.gmanetwork.com/news/money/economy/1013584/marcos-temporarily-halts-excise-taxes-on-lpg-kerosene/story/
+
+## 2026-12-24 19:02 PHT | threads | PUBLISHED LIVE
+**Topic:** Napocor energized five diesel power plants for five island barangays in Banguingui, Sulu (Dec 18; 1,248 households; effort dates to the 1990s). **Hook:** "Ilang dekada bago dumating ang maaasahang ilaw." **Tagalog beat:** same line (opener)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhVDH7nm9qR
+**Sources:** https://www.napocor.gov.ph/napocor-brings-long-awaited-light-to-five-islands-in-banguingui-sulu/ ; https://mb.com.ph/article/10949770/business/trade-industry/after-waiting-since-1990s-five-sulu-islands-finally-get-grid-power (search listing only, page returned 403)

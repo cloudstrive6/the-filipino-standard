@@ -7246,3 +7246,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** 2027 budget (P7.2T) ratified Dec 23 while the lone Senate "no" vote said the report arrived 11 a.m. that day without line-item annexes; proposed rule: no complete annexes, no vote. **Hook:** "Would anyone sign a contract before seeing the itemized pages?" **Tagalog beat:** "Pera ng bayan, pero buod lang ang nakita bago bumoto?" (closing_line)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhW4JNJG5P9
 **Sources:** https://newsinfo.inquirer.net/2363142/2027-budget-why-diokno-lacson-others-voted-no ; https://www.gmanetwork.com/news/topstories/nation/1013660/lacson-claims-suansing-had-last-minute-efforts-to-amend-bicam-report/story/
+
+## 2026-12-25 19:04 PHT | threads | PUBLISHED LIVE
+**Topic:** DOTr probing holiday surge pricing on ride-hailing apps; surge allowed only up to a ceiling; proposed fix: show the legal maximum beside the quoted fare. **Hook:** "A surge fare cap only protects riders who can check it." **Tagalog beat:** "Paano mo irereklamo ang sobra kung hindi mo alam ang limit?" (mid_pivot)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhXoO5Dkbhy
+**Sources:** https://www.gmanetwork.com/news/topstories/nation/1013688/dotr-probes-surge-pricing-of-ride-hailing-services-amid-holiday-season/story/ ; https://mb.com.ph/2026/12/24/ride-hailing-services-warned-vs-holiday-fare-surges (search listing only, page returned 403)

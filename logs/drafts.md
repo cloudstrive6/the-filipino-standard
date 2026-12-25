@@ -7241,3 +7241,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** Napocor energized five diesel power plants for five island barangays in Banguingui, Sulu (Dec 18; 1,248 households; effort dates to the 1990s). **Hook:** "Ilang dekada bago dumating ang maaasahang ilaw." **Tagalog beat:** same line (opener)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhVDH7nm9qR
 **Sources:** https://www.napocor.gov.ph/napocor-brings-long-awaited-light-to-five-islands-in-banguingui-sulu/ ; https://mb.com.ph/article/10949770/business/trade-industry/after-waiting-since-1990s-five-sulu-islands-finally-get-grid-power (search listing only, page returned 403)
+
+## 2026-12-25 12:04 PHT | threads | PUBLISHED LIVE
+**Topic:** 2027 budget (P7.2T) ratified Dec 23 while the lone Senate "no" vote said the report arrived 11 a.m. that day without line-item annexes; proposed rule: no complete annexes, no vote. **Hook:** "Would anyone sign a contract before seeing the itemized pages?" **Tagalog beat:** "Pera ng bayan, pero buod lang ang nakita bago bumoto?" (closing_line)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhW4JNJG5P9
+**Sources:** https://newsinfo.inquirer.net/2363142/2027-budget-why-diokno-lacson-others-voted-no ; https://www.gmanetwork.com/news/topstories/nation/1013660/lacson-claims-suansing-had-last-minute-efforts-to-amend-bicam-report/story/

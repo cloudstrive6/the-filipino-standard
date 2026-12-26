@@ -7251,3 +7251,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** DOTr probing holiday surge pricing on ride-hailing apps; surge allowed only up to a ceiling; proposed fix: show the legal maximum beside the quoted fare. **Hook:** "A surge fare cap only protects riders who can check it." **Tagalog beat:** "Paano mo irereklamo ang sobra kung hindi mo alam ang limit?" (mid_pivot)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhXoO5Dkbhy
 **Sources:** https://www.gmanetwork.com/news/topstories/nation/1013688/dotr-probes-surge-pricing-of-ride-hailing-services-amid-holiday-season/story/ ; https://mb.com.ph/2026/12/24/ride-hailing-services-warned-vs-holiday-fare-surges (search listing only, page returned 403)
+
+## 2026-12-26 12:04 PHT | threads | PUBLISHED LIVE
+**Topic:** DPWH says identical photos were uploaded ~2,000+ times as proof of project work; at least 10 project engineers may be dismissed in January after review; proposed fix: flag repeat images at upload and hold payment until a site check. **Hook:** "A progress photo proves nothing if it can be uploaded again and again." **Tagalog beat:** "Buwis ang bayad, tapos paulit-ulit na litrato ang patunay?" (closing_line)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhZc9ayjeDH
+**Sources:** https://www.philstar.com/headlines/2026/12/24/2578801/dpwh-dismiss-10-erring-project-engineers ; https://www.manilatimes.net/2026/12/26/news/national/10-erring-dpwh-engineers-allowed-holiday-break/2497606 ; https://tribune.net.ph/2026/12/22/dpwh-eyes-10-project-engineers-dismissal

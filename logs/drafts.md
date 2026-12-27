@@ -7266,3 +7266,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** Senate President Gatchalian says the Senate will prioritize ending non-technical system loss charges (SB 2350); proposed fix: publish per utility the technical vs non-technical split before the vote. **Hook:** "Stolen power should not end up on an honest household's bill." **Tagalog beat:** "Magkano ang mababawas, hindi lang kung may mababawas." (closing_line)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhcBwRFEVBI
 **Sources:** https://mb.com.ph/2026/12/27/gatchalian-vows-senate-will-prioritize-bill-removing-non-technical-system-loss-charges (search listing only, page returned 403) ; https://wingatchalian.com/news/gatchalian-files-bill-seeking-to-end-system-loss-charges-that-burden-power-consumers/
+
+## 2026-12-27 19:04 PHT | threads | PUBLISHED LIVE
+**Topic:** Senate urged to pass travel tax abolition (House passed HB 8464 in March); collections split 50% TIEZA, 40% CHED tourism education, 10% NCCA; proposed fix: repeal with replacement funding named line by line. **Hook:** "Scrapping the travel tax is the easy part." **Tagalog beat:** "Kung aalisin ang singil, sino ang sasagot sa mga iskolar?" (closing_line)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhcxuU7Ifsp
+**Sources:** https://www.rappler.com/philippines/senate-pressed-pass-measure-scrapping-travel-tax/ (headline list only, page returned 403) ; https://canadianinquirer.net/2026/12/27/tax-expert-urges-senate-to-scrap-philippine-travel-tax-as-holiday-travel-peaks/ (search summary only, 403) ; https://tieza.gov.ph/travel-tax/ (search listing)

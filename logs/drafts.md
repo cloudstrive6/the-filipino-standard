@@ -7261,3 +7261,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** 2027 education funding put at 4.05% of GDP (within the 4-6% benchmark) but below 2026's 4.4%; budget awaits signature; proposed fix: publish learning, classroom and teacher targets and report quarterly. **Hook:** "\"Meets the UN benchmark\" sounds like a win. Check the margin." **Tagalog beat:** "Pasado sa sukatan, pero natututo ba ang bata?" (closing_line)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhaM5OJFtEr
 **Sources:** https://www.gmanetwork.com/news/topstories/nation/1013780/2027-education-budget-equivalent-to-4-05-of-gdp-win-gatchalian/story/ ; https://mb.com.ph/2026/12/26/gatchalian-2027-education-budget-reaches-405-of-gdp-meets-un-benchmark (search listing only, page returned 403) ; https://www.philstar.com/headlines/2026/01/06/2499034/education-gets-p135-trillion-budget-highest-ever (2026 baseline, search listing)
+
+## 2026-12-27 12:04 PHT | threads | PUBLISHED LIVE
+**Topic:** Senate President Gatchalian says the Senate will prioritize ending non-technical system loss charges (SB 2350); proposed fix: publish per utility the technical vs non-technical split before the vote. **Hook:** "Stolen power should not end up on an honest household's bill." **Tagalog beat:** "Magkano ang mababawas, hindi lang kung may mababawas." (closing_line)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhcBwRFEVBI
+**Sources:** https://mb.com.ph/2026/12/27/gatchalian-vows-senate-will-prioritize-bill-removing-non-technical-system-loss-charges (search listing only, page returned 403) ; https://wingatchalian.com/news/gatchalian-files-bill-seeking-to-end-system-loss-charges-that-burden-power-consumers/

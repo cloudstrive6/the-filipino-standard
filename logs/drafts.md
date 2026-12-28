@@ -7276,3 +7276,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** DBM adds geographic coordinates to infrastructure proposals for the 2028 budget and wants to trace where projects are dropped; proposed fix: publish the coordinates and the reason for each drop. **Hook:** "A pin on a map can expose a project that isn't where the paper says it is." **Tagalog beat:** "May tuldok sa mapa. May kalsada ba sa mismong lugar?" (closing_line)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhemfZNHLfX
 **Sources:** https://www.manilatimes.net/2026/12/28/business/dbm-tightens-project-screening-for-2028-budget/2497973 ; https://businessmirror.com.ph/2026/12/28/with-eye-on-sc-ruling-dbm-readies-reforms/
+
+## 2026-12-28 19:04 PHT | threads | PUBLISHED LIVE
+**Topic:** NGCP proposes a 10-year plan to cut average all-in power rates at least 50% by 2036 (universal charges, taxes, system losses, grid batteries); DOE urges caution on battery ownership; proposed fix: publish per-item centavos per kWh, year, upfront payer, and consequence of a miss. **Hook:** "A promise to halve power rates by 2036 needs a scorecard, not applause." **Tagalog beat:** "Ang pangakong kalahati, dapat may buong kuwenta." (closing_line)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhfWj-gm6GK
+**Sources:** https://powerphilippines.com/ngcp-proposes-50-cut-in-power-costs-by-2036/ ; https://astig.ph/ngcp-power-bill-bawas-halve-electricity-rates-2036-2026/ ; https://www.rappler.com/business/national-grid-corporation-philippines-proposal-halve-electricity-rates-2036/ (headline list and search only, page returned 403)

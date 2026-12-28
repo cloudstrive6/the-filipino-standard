@@ -7271,3 +7271,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** Senate urged to pass travel tax abolition (House passed HB 8464 in March); collections split 50% TIEZA, 40% CHED tourism education, 10% NCCA; proposed fix: repeal with replacement funding named line by line. **Hook:** "Scrapping the travel tax is the easy part." **Tagalog beat:** "Kung aalisin ang singil, sino ang sasagot sa mga iskolar?" (closing_line)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhcxuU7Ifsp
 **Sources:** https://www.rappler.com/philippines/senate-pressed-pass-measure-scrapping-travel-tax/ (headline list only, page returned 403) ; https://canadianinquirer.net/2026/12/27/tax-expert-urges-senate-to-scrap-philippine-travel-tax-as-holiday-travel-peaks/ (search summary only, 403) ; https://tieza.gov.ph/travel-tax/ (search listing)
+
+## 2026-12-28 12:04 PHT | threads | PUBLISHED LIVE
+**Topic:** DBM adds geographic coordinates to infrastructure proposals for the 2028 budget and wants to trace where projects are dropped; proposed fix: publish the coordinates and the reason for each drop. **Hook:** "A pin on a map can expose a project that isn't where the paper says it is." **Tagalog beat:** "May tuldok sa mapa. May kalsada ba sa mismong lugar?" (closing_line)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhemfZNHLfX
+**Sources:** https://www.manilatimes.net/2026/12/28/business/dbm-tightens-project-screening-for-2028-budget/2497973 ; https://businessmirror.com.ph/2026/12/28/with-eye-on-sc-ruling-dbm-readies-reforms/

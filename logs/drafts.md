@@ -7286,3 +7286,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** PSA 2026 APIS: 10.8% of families (about 3.25 million) moderately or severely food insecure; Caraga 20.4% vs Cordillera 2.3%; proposed fix: yearly regional targets, a named accountable agency, public report on results. **Hook:** "A national average can hide an empty plate." **Tagalog beat:** "Bakit nakadepende sa rehiyon ang laman ng plato?" (closing_line)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhhLWpGFJDv
 **Sources:** https://www.manilatimes.net/2026/12/29/business/top-business/food-insecurity-hits-325m-filipino-families/2498210 ; https://bworldonline.com/the-nation/2026/12/28/803608/over-3-25m-filipino-families-faced-food-insecurity-in-2026-psa-says/ (headline list and search only)
+
+## 2026-12-29 19:02 PHT | threads | PUBLISHED LIVE
+**Topic:** ERC's 24 show-cause orders to 13 generation firms over unplanned outages beyond limits; fines up to ₱50M possible, none imposed yet; proposed fix: public case tracker (unit, excess days, explanation, ruling, date). **Hook:** "Power plant outage limits mean little without a visible ending." **Tagalog beat:** "Ang palugit ay may bilang. Ang pasya, dapat may petsa." (closing_line)
+**URL:** https://www.threads.com/@thefilipinostandard/post/Dhh7Hbim1Cw
+**Sources:** https://powerphilippines.com/erc-issues-24-show-cause-orders-to-13-generation-firms-over-outage-limits/ ; https://mb.com.ph/article/10950178/business/trade-industry/10-power-firms-face-fines-of-up-to-50-million-over-prolonged-plant-outages (headline list only, page returned 403) ; https://mb.com.ph/2026/12/21/erc-weighs-50-million-outage-fines-on-power-companies (search only)

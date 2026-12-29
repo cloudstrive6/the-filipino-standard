@@ -7281,3 +7281,8 @@ A key witness just testified he has no personal knowledge tying former Speaker R
 **Topic:** NGCP proposes a 10-year plan to cut average all-in power rates at least 50% by 2036 (universal charges, taxes, system losses, grid batteries); DOE urges caution on battery ownership; proposed fix: publish per-item centavos per kWh, year, upfront payer, and consequence of a miss. **Hook:** "A promise to halve power rates by 2036 needs a scorecard, not applause." **Tagalog beat:** "Ang pangakong kalahati, dapat may buong kuwenta." (closing_line)
 **URL:** https://www.threads.com/@thefilipinostandard/post/DhfWj-gm6GK
 **Sources:** https://powerphilippines.com/ngcp-proposes-50-cut-in-power-costs-by-2036/ ; https://astig.ph/ngcp-power-bill-bawas-halve-electricity-rates-2036-2026/ ; https://www.rappler.com/business/national-grid-corporation-philippines-proposal-halve-electricity-rates-2036/ (headline list and search only, page returned 403)
+
+## 2026-12-29 12:04 PHT | threads | PUBLISHED LIVE
+**Topic:** PSA 2026 APIS: 10.8% of families (about 3.25 million) moderately or severely food insecure; Caraga 20.4% vs Cordillera 2.3%; proposed fix: yearly regional targets, a named accountable agency, public report on results. **Hook:** "A national average can hide an empty plate." **Tagalog beat:** "Bakit nakadepende sa rehiyon ang laman ng plato?" (closing_line)
+**URL:** https://www.threads.com/@thefilipinostandard/post/DhhLWpGFJDv
+**Sources:** https://www.manilatimes.net/2026/12/29/business/top-business/food-insecurity-hits-325m-filipino-families/2498210 ; https://bworldonline.com/the-nation/2026/12/28/803608/over-3-25m-filipino-families-faced-food-insecurity-in-2026-psa-says/ (headline list and search only)
